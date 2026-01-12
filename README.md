@@ -30,7 +30,7 @@
 
 ### 🔹 Contato  
 - 📧 E-mail: **heytorqueiroz@gmail.com**  
-- 💼 [LinkedIn](www.linkedin.com/in/heytor-alves-a2324795)   
+- 💼 [Linkedin](www.linkedin.com/in/heytor-alves-a2324795)   
 
 ---
 
